@@ -1,0 +1,2169 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <!-- Splide CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <nav class="bg-dark border-b border-dark2">
+    <div class="mx-auto">
+      <div class="flex items-center justify-between h-12">
+        <div class="flex items-center sm:gap-4 gap-3">
+          <!-- Desktop Sidebar Button -->
+          <button id="desktop-sidebar" aria-label="Toggle menu"
+            class="demo-trigger hidden lg:block xl:px-19 md:px-6 py-5 bg-dark2 hover:bg-dark cursor-pointer transition-colors"
+            aria-label="Toggle menu">
+            <svg width="42" height="8" viewBox="0 0 42 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="42" height="2" fill="white" />
+              <rect y="6" width="42" height="2" fill="white" />
+            </svg>
+          </button>
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-toggle" class="lg:hidden text-white hover:text-teal p-2 transition-colors"
+            aria-label="Toggle mobile menu">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect y="12" width="32" height="2" fill="white" />
+              <rect y="18" width="32" height="2" fill="white" />
+            </svg>
+          </button>
+          <a href="index.html" class="flex items-center">
+            <!-- replace with your logo img -->
+            <img src="assets/images/logo.svg" alt="Pixxen" class="img-fluid sm:w-auto w-34" />
+          </a>
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden lg:flex items-center space-x-8">
+          <!-- ====== SERVICES DROPDOWN ====== -->
+          <div class="desktop-dropdown">
+            <a href="#services"
+              class="text-white hover:text-orange transition-colors text-base font-medium desktop-dropdown-toggle">
+              SERVICES <span class="desktop-dropdown-icon ml-1">+</span>
+            </a>
+
+            <!-- Mega panel: list LEFT + grid RIGHT -->
+            <div class="desktop-dropdown-menu">
+              <!-- LEFT: service items -->
+              <ul class="dropdown-service-list">
+                <li>
+                  <a href="mobile-app-design.html">
+                    <span class="service-icon">
+                      <!-- Mobile icon -->
+                      <img src="assets/images/dropdownicon1.svg" class="img-fluid" alt="dropdown-icon" />
+                    </span>
+                    MOBILE APP DESIGN
+                  </a>
+                </li>
+                <li>
+                  <a href="dashboard-design.html">
+                    <span class="service-icon">
+                      <!-- Dashboard/pie icon -->
+                      <img src="assets/images/dropdownicon2.svg" class="img-fluid" alt="dropdown-icon" />
+                    </span>
+                    DASHBOARD DESIGN
+                  </a>
+                </li>
+                <li>
+                  <a href="website-design.html">
+                    <span class="service-icon">
+                      <!-- Monitor icon -->
+                      <img src="assets/images/dropdownicon3.svg" class="img-fluid" alt="dropdown-icon" />
+                    </span>
+                    WEBSITE DESIGN
+                  </a>
+                </li>
+                <li>
+                  <a href="web-application-design.html">
+                    <span class="service-icon">
+                      <!-- Laptop icon -->
+                      <img src="assets/images/dropdownicon4.svg" class="img-fluid" alt="dropdown-icon" />
+                    </span>
+                    WEB APP DESIGN
+                  </a>
+                </li>
+                <li>
+                  <a href="saas-design.html">
+                    <span class="service-icon">
+                      <!-- Desktop/screen icon -->
+                      <img src="assets/images/dropdownicon5.svg" class="img-fluid" alt="dropdown-icon" />
+                    </span>
+                    SAAS DESIGN
+                  </a>
+                </li>
+                <li>
+                  <a href="branding-design.html">
+                    <span class="service-icon">
+                      <!-- Brand/star icon -->
+                      <img src="assets/images/dropdownicon6.svg" class="img-fluid" alt="dropdown-icon" />
+                    </span>
+                    BRANDING
+                  </a>
+                </li>
+              </ul>
+
+              <!-- right: items -->
+              <div class="flex items-end">
+                <img src="assets/images/dropdown-shape.svg" alt="" />
+              </div>
+            </div>
+            <!-- end .desktop-dropdown-menu -->
+          </div>
+          <!-- ====== end SERVICES ====== -->
+
+          <a href="case-study.html" class="text-white hover:text-orange transition-colors text-base font-medium">CASE
+            STUDIES</a>
+          <a href="about.html" class="text-white hover:text-orange transition-colors text-base font-medium">ABOUT</a>
+          <a href="blog.html" class="text-white hover:text-orange transition-colors text-base font-medium">BLOG</a>
+          <a href="contact.html"
+            class="text-white hover:text-orange transition-colors text-base font-medium">Contact</a>
+        </div>
+
+        <!-- Desktop Buttons -->
+        <div class="hidden lg:flex items-center">
+          <a href="contact.html"
+            class="hidden mega-reveal-btn relative overflow-hidden cursor-pointer sm:block xl:px-12 md:px-5 py-3 text-white border border-dark2 transition-all font-medium">
+            <div class="text-mask md:h-6 h-6 overflow-hidden flex flex-col">
+              <span class="t-up text-base font-medium text-white uppercase">OUR Contact</span>
+              <span class="t-down text-base font-medium text-white uppercase">OUR Contact</span>
+            </div>
+          </a>
+          <a href="contact.html"
+            class="xl:px-12 md:px-5 mega-reveal-btn relative overflow-hidden cursor-pointer py-3 bg-yellow text-dark transition-colors font-bold">
+            <div class="text-mask md:h-6 h-6 overflow-hidden flex flex-col">
+              <span class="t-up text-base font-medium text-dark uppercase">Let’s Connect</span>
+              <span class="t-down text-base font-medium text-dark uppercase">Let’s Connect</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Mobile LET'S CONNECT -->
+        <a href="contact.html"
+          class="lg:hidden px-4 sm:px-5 mobile-letconnect mega-reveal-btn relative overflow-hidden cursor-pointer py-4 sm:py-4 bg-white text-black transition-colors font-bold">
+          <div class="text-mask sm:h-5 h-4 overflow-hidden flex flex-col">
+            <span class="t-up text-sm font-medium text-black uppercase">OUR Let’s Connect</span>
+            <span class="t-down text-sm font-medium text-black uppercase">OUR Let’s Connect</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- ====================== MOBILE MENU (2-panel) ====================== -->
+    <!-- Dark overlay -->
+    <div id="mobile-overlay" class="mobile-overlay"></div>
+
+    <!-- Wrapper holds both panels -->
+    <div id="mobile-menu-wrapper" class="mobile-menu-wrapper">
+      <!-- PANEL 1: Main Menu -->
+      <div id="mm-main" class="mm-panel mm-main">
+        <div class="mm-main-header">
+          <span class="mm-title">Menu</span>
+          <button id="mm-close" class="mm-close-btn" aria-label="Close menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M10.5859 12L2.79297 4.20706L4.20718 2.79285L12.0001 10.5857L19.793 2.79285L21.2072 4.20706L13.4143 12L21.2072 19.7928L19.793 21.2071L12.0001 13.4142L4.20718 21.2071L2.79297 19.7928L10.5859 12Z"
+                fill="white" />
+            </svg>
+          </button>
+        </div>
+
+        <ul class="mm-nav-list">
+          <li>
+            <!-- SERVICES: opens panel 2 -->
+            <button id="mm-services-trigger" class="mm-nav-link w-full text-left"
+              style="background: none; border: none; cursor: pointer">
+              SERVICES
+              <span class="mm-plus">+</span>
+            </button>
+          </li>
+          <li>
+            <a href="case-study.html" class="mm-nav-link">case studies</a>
+          </li>
+          <li><a href="about.html" class="mm-nav-link">about</a></li>
+          <li><a href="blog.html" class="mm-nav-link">blog</a></li>
+          <li><a href="contact.html" class="mm-nav-link">contact</a></li>
+          <li><a href="team.html" class="mm-nav-link">team</a></li>
+          <li>
+            <div class="flex justify-start mt-8 mx-4">
+              <a href="contact.html"
+                class="mega-reveal-btn relative overflow-hidden cursor-pointer md:px-10 md:py-4 sm:px-8 sm:py-4 px-6 py-4 rounded-2xl ease-[cubic-bezier(0.2,1,0.3,1)] active:scale-95 bg-white transition-all duration-200">
+                <div class="btn-inner relative z-2 flex items-center gap-3">
+                  <div
+                    class="icon-circle h-6 w-6 rounded-full bg-black flex items-center justify-center overflow-hidden">
+                    <div class="icon-slider flex flex-row">
+                      <svg class="arrow-icon w-4 h-4 shrink-0 mx-2.5" viewBox="0 0 16 16">
+                        <path
+                          d="M12.1716 6.77822L6.8076 1.41421L8.2218 0L16 7.77822L8.2218 15.5563L6.8076 14.1421L12.1716 8.77822H0V6.77822H12.1716Z"
+                          fill="var(--color-white)" />
+                      </svg>
+                      <svg class="arrow-icon w-4 h-4 shrink-0 mx-2.5" viewBox="0 0 16 16">
+                        <path
+                          d="M12.1716 6.77822L6.8076 1.41421L8.2218 0L16 7.77822L8.2218 15.5563L6.8076 14.1421L12.1716 8.77822H0V6.77822H12.1716Z"
+                          fill="var(--color-white)" />
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="text-mask md:h-7.5 h-6 overflow-hidden flex flex-col">
+                    <span class="t-up md:text-[20px] text-base font-medium text-black uppercase">Let’s Connect</span>
+                    <span class="t-down md:text-[20px] text-base font-medium text-black uppercase">Let’s Connect</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </li>
+        </ul>
+
+        <!-- LET'S CONNECT -->
+        <div>
+          <div>
+            <div class="w-full flex justify-end">
+              <img src="assets/images/menu-mobile-shape.svg" class="img-fluid sm:w-auto w-[190px]" alt="mobile menu" />
+            </div>
+            <img src="assets/images/mobile-bottom-logo.svg" class="img-fluid w-full" alt="mobile menu" />
+          </div>
+        </div>
+      </div>
+
+      <!-- PANEL 2: Services -->
+      <div id="mm-services" class="mm-panel mm-services">
+        <div class="mm-services-header">
+          <button id="mm-back" class="mm-back-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            BACK
+          </button>
+          <button id="mm-services-close" class="mm-close-btn" aria-label="Close menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M10.5859 12L2.79297 4.20706L4.20718 2.79285L12.0001 10.5857L19.793 2.79285L21.2072 4.20706L13.4143 12L21.2072 19.7928L19.793 21.2071L12.0001 13.4142L4.20718 21.2071L2.79297 19.7928L10.5859 12Z"
+                fill="white" />
+            </svg>
+          </button>
+        </div>
+
+        <div>
+          <div class="mm-services-title">Services</div>
+
+          <!-- 2×3 grid -->
+          <div class="mm-services-grid">
+            <!-- Mobile App Design -->
+            <a href="mobile-app-design.html" class="mm-service-card">
+              <span class="card-icon">
+                <img src="assets/images/dropdownicon1.svg" class="img-fluid" alt="dropdown-icon" />
+              </span>
+              <span class="card-label">MOBILE APP DESIGN</span>
+            </a>
+            <!-- Dashboard Design -->
+            <a href="dashboard-design.html" class="mm-service-card">
+              <span class="card-icon">
+                <img src="assets/images/dropdownicon2.svg" class="img-fluid" alt="dropdown-icon" />
+              </span>
+              <span class="card-label">DASHBOARD DESIGN</span>
+            </a>
+            <!-- Website Design -->
+            <a href="website-design.html" class="mm-service-card">
+              <span class="card-icon">
+                <img src="assets/images/dropdownicon3.svg" class="img-fluid" alt="dropdown-icon" />
+              </span>
+              <span class="card-label">WEBSITE DESIGN</span>
+            </a>
+            <!-- Web App Design -->
+            <a href="web-application-design.html" class="mm-service-card">
+              <span class="card-icon">
+                <img src="assets/images/dropdownicon4.svg" class="img-fluid" alt="dropdown-icon" />
+              </span>
+              <span class="card-label">WEB APP DESIGN</span>
+            </a>
+            <!-- SaaS Design -->
+            <a href="saas-design.html" class="mm-service-card">
+              <span class="card-icon">
+                <img src="assets/images/dropdownicon5.svg" class="img-fluid" alt="dropdown-icon" />
+              </span>
+              <span class="card-label">SAAS DESIGN</span>
+            </a>
+            <!-- Branding -->
+            <a href="branding-design.html" class="mm-service-card">
+              <span class="card-icon">
+                <img src="assets/images/dropdownicon6.svg" class="img-fluid" alt="dropdown-icon" />
+              </span>
+              <span class="card-label">BRANDING</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- decorative bottom grid -->
+        <div>
+          <div>
+            <div class="w-full flex justify-end">
+              <img src="assets/images/menu-mobile-shape.svg" class="img-fluid sm:w-auto w-47.5" alt="mobile menu" />
+            </div>
+            <img src="assets/images/mobile-bottom-logo.svg" class="img-fluid w-full" alt="mobile menu" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end mobile-menu-wrapper -->
+  </nav>
+
+  <!-- Full page menu -->
+  <div id="pixxen-menu" role="dialog" aria-modal="true" aria-label="Main navigation">
+    <!-- TOP PANEL: slides in from top -->
+    <div class="menu-top" id="menu-top">
+      <!-- Grid decoration top-left -->
+      <div class="deco-cross" style="top: 0px; left: 0px">
+        <img src="assets/images/large-menu-top.svg" class="img-fluid" alt="" />
+      </div>
+
+      <!-- Grid decoration top-right area -->
+      <div class="deco-cross" style="bottom: 0px; right: 0px">
+        <img src="assets/images/large-menu-bottom.svg" class="img-fluid" alt="" />
+      </div>
+
+      <!-- LET'S CONNECT -->
+
+      <a href="contact.html"
+        class="xl:px-12 connect-btn md:px-5 mega-reveal-btn relative overflow-hidden cursor-pointer py-3 bg-yellow text-black transition-colors font-bold">
+        <div class="text-mask md:h-6 h-6 overflow-hidden flex flex-col">
+          <span class="t-up text-base font-medium text-black uppercase">Let’s Connect</span>
+          <span class="t-down text-base font-medium text-black uppercase">Let’s Connect</span>
+        </div>
+      </a>
+
+      <!-- CLOSE BUTTON -->
+      <div class="close-wrap">
+        <button class="close-btn" id="menu-close" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 6L18 18M6 18L18 6" stroke="white" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- NAV LINKS -->
+      <nav class="nav-columns" id="nav-columns">
+        <div class="nav-col" id="col-services">
+          <div class="nav-col-title">Services</div>
+          <ul>
+            <li><a href="mobile-app-design.html">Mobile App Design</a></li>
+            <li><a href="dashboard-design.html">Dashboard Design</a></li>
+            <li><a href="website-design.html">Website Design</a></li>
+            <li><a href="web-application-design.html">Web App Design</a></li>
+            <li><a href="saas-design.html">SaaS Design</a></li>
+            <li><a href="branding-design.html">Branding</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-col" id="col-pixxen">
+          <div class="nav-col-title">Pixxen</div>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="case-study.html">Case Studies</a></li>
+            <li><a href="team.html">Team</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-col" id="col-resources">
+          <div class="nav-col-title">Resources</div>
+          <ul>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-col" id="col-legal">
+          <div class="nav-col-title">Legal</div>
+          <ul>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <!-- /menu-top -->
+
+    <!-- BOTTOM PANEL: slides in from bottom (logo bar) -->
+    <div class="menu-bottom" id="menu-bottom">
+      <!-- LOGO -->
+      <div class="bottom-logo" id="bottom-logo">
+        <img src="assets/images/pixxen-footerlogo.png" class="img-fluid" alt="largemenu" />
+      </div>
+    </div>
+    <!-- /menu-bottom -->
+  </div>
+  <!-- Full page menu -->
+
+
+  <!-- Hero Section -->
+  <section
+    class="min-h-screen md:min-h-[80vh] bg-white overflow-hidden font-bogle pt-20 md:pt-10 m-4 relative common-paragraph">
+
+    <div class="z-10 h-full">
+      <div class="flex flex-col lg:flex-row gap-4 md:gap-0 justify-between  h-full">
+
+        <!-- Left Content -->
+        <div class="lg:max-w-156 max-w-full flex flex-col md:p-8">
+
+          <h1 class="text-[42px] lg:text-start text-center md:text-[64px] font-normal leading-[100%] text-black uppercase mb-6">
+            <span class="text-orange">RESTORATION</span> WEBSITE DESIGN THE FOUNDATION FOR GREAT SEO
+          </h1>
+
+          <p class="text-gray3 lg:text-start text-center text-[14px] sm:text-base font-normal leading-[130%] font-farro mb-6">
+            A custom website built for water, fire, mold, and storm restoration companies.
+            Designed for emergencies, structured for search engines, and ready to convert
+            when someone in crisis lands on your page.
+          </p>
+
+          <div class="mb-6 lg:text-start text-center">
+            <a href="contact.html"
+              class="inline-flex items-center justify-center px-6 py-2 sm:px-8 sm:py-4 rounded-[100px] mega-reveal-btn relative overflow-hidden bg-orange text-white font-normal leading-25 transition-colors uppercase">
+              <div class="text-mask h-6 sm:h-7 overflow-hidden flex flex-col">
+                <span class="t-up text-base sm:text-xl font-medium text-white">
+                  Book a free 15-min call
+                </span>
+                <span class="t-down text-base sm:text-xl font-medium text-white">
+                  Book a free 15-min call
+                </span>
+              </div>
+            </a>
+          </div>
+
+          <div class="space-y-1 text-gray3 text-[14px] sm:text-base font-normal leading-[130%] font-farro text-center lg:text-start lg:w-full lg:block flex justify-center flex-col items-center">
+
+            <div class="flex items-center gap-2">
+              <img src="assets/images/restoration-gray-check.svg" alt="check">
+              <span>IICRC-aware design</span>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <img src="assets/images/restoration-gray-check.svg" alt="check">
+              <span>Emergency-focused user experience</span>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <img src="assets/images/restoration-gray-check.svg" alt="check">
+              <span>Built to rank in local search</span>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Right Image -->
+        <div class="relative max-w-314 w-full flex justify-center lg:justify-end restoration-svg-anm">
+
+          <img src="assets/images/restoration-banner-person.png" class="w-full h-auto object-contain relative "
+            alt="Restoration Website Design">
+
+          <!-- bottom half circle shape -->
+          <div
+            class="leaf leaf-left absolute bottom-0 left-0 pointer-events-none w-24 sm:w-32 md:w-48 lg:w-50 2xl:w-79 aspect-square">
+            <svg viewBox="0 0 316 316" class="w-full h-full">
+              <path
+                d="M316 316C316 274.502 307.826 233.411 291.946 195.072C276.065 156.733 252.789 121.898 223.446 92.5543C194.102 63.2109 159.267 39.9346 120.928 24.0541C82.5891 8.17358 41.4977 -1.81392e-06 0 0V316H316Z"
+                fill="#fff" />
+            </svg>
+          </div>
+
+          <!-- top half circle shape -->
+          <div
+            class="leaf leaf-right absolute top-0 right-0 pointer-events-none w-24 sm:w-32 md:w-48 lg:w-50 2xl:w-79 aspect-square">
+            <svg viewBox="0 0 316 316" class="w-full h-full">
+              <path
+                d="M0 0C0 41.4977 8.17358 82.5891 24.0541 120.928C39.9346 159.267 63.2109 194.102 92.5543 223.446C121.898 252.789 156.733 276.065 195.072 291.946C233.411 307.826 274.502 316 316 316V0H0Z"
+                fill="#fff" />
+            </svg>
+          </div>
+
+
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Stats Section -->
+  <section class=" bg-white font-bogle  common-paragraph ml-4 mr-4">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 md:gap-4 font-farro text-slate-900">
+
+      <!-- Card 1 -->
+      <div class="bg-gray rounded-xl md:rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+        <div class="text-[40px] md:text-[56px] text-black font-normal leading-[100%] font-bogle mb-7.5">
+          87%
+        </div>
+        <div class="text-sm sm:text-base font-normal leading-[130%] text-black max-w-80">
+          Of restoration searches happen on mobile, often from a flooding basement.
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="bg-yellow rounded-xl md:rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+        <div class="text-[40px] md:text-[56px] text-black font-normal leading-[100%] font-bogle mb-7.5">
+          3 min
+        </div>
+        <div class="text-sm sm:text-base font-normal leading-[130%] text-black max-w-78.25">
+          Time most homeowners spend choosing a restoration company in a crisis
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="bg-black rounded-xl md:rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+        <div class="text-[40px] md:text-[56px] text-white font-normal leading-[100%] font-bogle mb-7.5">
+          3-pack
+        </div>
+        <div class="text-sm sm:text-base font-normal leading-[130%] text-white max-w-78.25">
+          Google Maps positions take 70%+ of all local restoration calls
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="bg-orange rounded-xl md:rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+        <div class="text-[40px] md:text-[56px] text-white font-normal leading-[100%] font-bogle mb-7.5">
+          $31+
+        </div>
+        <div class="text-sm sm:text-base font-normal leading-[130%] text-white max-w-78.25">
+          Cost per click for "water damage restoration near me" on Google Ads
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!--  four restoration section  -->
+  <section class="restoration-stack-section min-h-screen py-12 sm:py-14 md:py-16 lg:py-24 bg-white common-paragraph">
+    <div class="container">
+
+      <!-- heading area -->
+      <div class="text-center  mb-8 sm:mb-12 md:mb-16 max-w-184 mx-auto font-bogle">
+        <div
+          class="inline-block bg-soft-orange text-[#C42904] text-sm md:text-base lg:text-xl font-normal uppercase px-3 py-1 rounded-full mb-6">
+          FOUR EMERGENCIES, FOUR LANDING PAGES
+        </div>
+        <h2
+          class="text-center text-[32px] sm:text-[50px] md:text-[64px] font-normal leading-[100%] text-dark uppercase">
+          Designed around the four restoration emergencies
+        </h2>
+        <p
+          class="text-center text-gray3 text-[14px] sm:text-base font-normal leading-[130%] mt-2 sm:mt-4 font-farro  mx-auto">
+          Each emergency type gets a dedicated landing page — built to convert, structured to be found by search
+          engines.
+        </p>
+      </div>
+
+      <!-- heading area -->
+      <div class="space-y-6 md:space-y-8 restoration-cards ">
+        <!-- Blue card -->
+        <div
+          class="restoration-card-wrapper restoration-svg-anm sticky top-25 hover:scale-101 transition-transform duration-500 ease-out will-change-transform">
+          <div
+            class="restoration-card bg-white rounded-xl sm:rounded-2xl md:rounded-4xl border-2 border-[#D9F0FF] flex flex-col md:flex-row items-center md:items-start relative overflow-hidden">
+
+            <!-- Left Side -->
+            <div
+              class="bg-soft-blue w-full md:w-188 flex items-center justify-center relative min-h-45 sm:min-h-65 md:min-h-103.75 self-stretch overflow-hidden ">
+              <!-- Decorative circles -->
+              <!-- bottom half section -->
+              <div
+                class="leaf leaf-left absolute bottom-0 left-0 pointer-events-none w-25 sm:w-40 md:w-46 aspect-square">
+                <svg viewBox="0 0 316 316" class="w-full h-full">
+                  <path
+                    d="M316 316C316 274.502 307.826 233.411 291.946 195.072C276.065 156.733 252.789 121.898 223.446 92.5543C194.102 63.2109 159.267 39.9346 120.928 24.0541C82.5891 8.17358 41.4977 -1.81392e-06 0 0V316H316Z"
+                    fill="#fff" />
+                </svg>
+              </div>
+
+              <!-- top half circle shape -->
+              <div
+                class="leaf leaf-right absolute top-0 right-0 pointer-events-none w-25 sm:w-40 md:w-46 aspect-square">
+                <svg viewBox="0 0 316 316" class="w-full h-full">
+                  <path
+                    d="M0 0C0 41.4977 8.17358 82.5891 24.0541 120.928C39.9346 159.267 63.2109 194.102 92.5543 223.446C121.898 252.789 156.733 276.065 195.072 291.946C233.411 307.826 274.502 316 316 316V0H0Z"
+                    fill="#fff" />
+                </svg>
+              </div>
+
+              <!-- Icon + Bars Group -->
+              <div class="relative flex items-center justify-center">
+                <!-- Bars -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-25 sm:w-45 md:w-73 h-px bg-blue top-0 z-20">
+                </div>
+                <div
+                  class="absolute left-1/2 -translate-x-1/2 w-45 sm:w-55 md:w-121.25 h-px bg-blue top-1/2 -translate-y-1/2">
+                </div>
+                <div class="absolute left-1/2 -translate-x-1/2 w-25 sm:w-45 md:w-73 h-px bg-blue bottom-0 z-20">
+                </div>
+
+                <!-- Icon -->
+                <div
+                  class="w-24 h-24 md:w-32 md:h-32 lg:w-36 lg:h-36 bg-white rounded-full flex items-center justify-center relative z-10">
+                  <img src="assets/images/restoration-blue-blood.svg" alt="icon"
+                    class="w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16 object-contain">
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="w-full md:w-188 flex flex-col p-3 sm:p-6 md:p-12 self-start z-10">
+
+              <h3 class="text-2xl md:text-[32px] font-normal leading-[110%] text-blue font-bogle uppercase mb-4">
+                Water damage restoration
+              </h3>
+
+              <p class="text-gray3 text-[14px] md:text-base font-normal leading-[130%] font-farro mb-6 max-w-164">
+                Burst pipes. Sewage backups. Sump pump failures. Storm flooding. Customers searching at 2am are already
+                standing in water — the landing page we build has 8 seconds to get them to call. Phone-first design,
+                click-to-call buttons, prominent emergency banner.
+              </p>
+
+              <div
+                class="flex flex-wrap gap-1 sm:gap-2 font-farro text-[12px] sm:text-[14px] md:text-base font-normal leading-[130%]">
+                <span class="bg-soft-blue text-blue2 px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Water damage restoration
+                </span>
+                <span class="bg-soft-blue text-blue2 px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Emergency water extraction
+                </span>
+                <span class="bg-soft-blue text-blue2 px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Burst pipe cleanup
+                </span>
+                <span class="bg-soft-blue text-blue2 px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Flooded basement repair
+                </span>
+                <span class="bg-soft-blue text-blue2 px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Water mitigation services
+                </span>
+                <span class="bg-soft-blue text-blue2 px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Sump pump failure restoration
+                </span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Orange card -->
+        <div
+          class="restoration-card-wrapper restoration-svg-anm sticky top-25 hover:scale-101 transition-transform duration-500 ease-out will-change-transform">
+          <div
+            class="restoration-card bg-white rounded-xl sm:rounded-2xl md:rounded-4xl border-2 border-[#FFCDC2] flex flex-col md:flex-row items-center md:items-start relative overflow-hidden">
+
+            <!-- Left Side -->
+            <div
+              class="bg-[#FFF2EF] w-full md:w-188 flex items-center justify-center relative min-h-45 sm:min-h-65 md:min-h-103.75 self-stretch overflow-hidden ">
+              <!-- bottom half section -->
+              <div
+                class="leaf leaf-left absolute bottom-0 left-0 pointer-events-none w-25 sm:w-40 md:w-46 aspect-square">
+                <svg viewBox="0 0 316 316" class="w-full h-full">
+                  <path
+                    d="M316 316C316 274.502 307.826 233.411 291.946 195.072C276.065 156.733 252.789 121.898 223.446 92.5543C194.102 63.2109 159.267 39.9346 120.928 24.0541C82.5891 8.17358 41.4977 -1.81392e-06 0 0V316H316Z"
+                    fill="#fff" />
+                </svg>
+              </div>
+
+              <!-- top half circle shape -->
+              <div
+                class="leaf leaf-right absolute top-0 right-0 pointer-events-none w-25 sm:w-40 md:w-46 aspect-square">
+                <svg viewBox="0 0 316 316" class="w-full h-full">
+                  <path
+                    d="M0 0C0 41.4977 8.17358 82.5891 24.0541 120.928C39.9346 159.267 63.2109 194.102 92.5543 223.446C121.898 252.789 156.733 276.065 195.072 291.946C233.411 307.826 274.502 316 316 316V0H0Z"
+                    fill="#fff" />
+                </svg>
+              </div>
+
+              <!-- Icon + Bars Group -->
+              <div class="relative flex items-center justify-center">
+                <!-- Bars -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-25 sm:w-45 md:w-73 h-px bg-orange top-0 z-20">
+                </div>
+                <div
+                  class="absolute left-1/2 -translate-x-1/2 w-45 sm:w-55 md:w-121.25 h-px bg-orange top-1/2 -translate-y-1/2">
+                </div>
+                <div class="absolute left-1/2 -translate-x-1/2 w-25 sm:w-45 md:w-73 h-px bg-orange bottom-0 z-20">
+                </div>
+
+                <!-- Icon -->
+                <div
+                  class="w-24 h-24 md:w-32 md:h-32 lg:w-36 lg:h-36 bg-white rounded-full flex items-center justify-center relative z-10">
+                  <img src="assets/images/restoration-fire-flame.svg" alt="icon"
+                    class="w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16 object-contain">
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="w-full md:w-188 flex flex-col p-3 sm:p-6 md:p-12 self-start z-10">
+
+              <h3 class="text-2xl md:text-[32px] font-normal leading-[110%] text-[#D2330D] font-bogle uppercase mb-4">
+                Fire & Smoke Damage Repair
+              </h3>
+
+              <p class="text-gray3 text-[14px] md:text-base font-normal leading-[130%] font-farro mb-6 max-w-164">
+                Smoke damage cleanup. Soot removal. Structural fire damage. Content restoration.
+                Most fire damage searches happen 24-72 hours after the event — your page has to do trust work,
+                not urgency work. Different layout, different copy, different conversion goal.
+              </p>
+
+              <div
+                class="flex flex-wrap gap-1 sm:gap-2 font-farro text-[12px] sm:text-[14px] md:text-base font-normal leading-[130%]">
+                <span class="bg-[#FFF2EF] text-[#D2330D] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Fire damage restoration
+                </span>
+                <span class="bg-[#FFF2EF] text-[#D2330D] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Smoke damage cleanup
+                </span>
+                <span class="bg-[#FFF2EF] text-[#D2330D] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Soot removal services
+                </span>
+                <span class="bg-[#FFF2EF] text-[#D2330D] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Contents restoration
+                </span>
+                <span class="bg-[#FFF2EF] text-[#D2330D] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  House fire cleanup company
+                </span>
+                <span class="bg-[#FFF2EF] text-[#D2330D] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Commercial fire damage repair
+                </span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Green card -->
+        <div
+          class="restoration-card-wrapper restoration-svg-anm sticky top-25 hover:scale-101 transition-transform duration-500 ease-out will-change-transform">
+          <div
+            class="restoration-card bg-white rounded-xl sm:rounded-2xl md:rounded-4xl border-2 border-[#DAEAC7] flex flex-col md:flex-row items-center md:items-start relative overflow-hidden">
+
+            <!-- Left Side -->
+            <div
+              class="bg-soft-green w-full md:w-188 flex items-center justify-center relative min-h-45 sm:min-h-65 md:min-h-103.75 self-stretch overflow-hidden ">
+              <!-- bottom half section -->
+              <div
+                class="leaf leaf-left absolute bottom-0 left-0 pointer-events-none w-25 sm:w-40 md:w-46 aspect-square">
+                <svg viewBox="0 0 316 316" class="w-full h-full">
+                  <path
+                    d="M316 316C316 274.502 307.826 233.411 291.946 195.072C276.065 156.733 252.789 121.898 223.446 92.5543C194.102 63.2109 159.267 39.9346 120.928 24.0541C82.5891 8.17358 41.4977 -1.81392e-06 0 0V316H316Z"
+                    fill="#fff" />
+                </svg>
+              </div>
+
+              <!-- top half circle shape -->
+              <div
+                class="leaf leaf-right absolute top-0 right-0 pointer-events-none w-25 sm:w-40 md:w-46 aspect-square">
+                <svg viewBox="0 0 316 316" class="w-full h-full">
+                  <path
+                    d="M0 0C0 41.4977 8.17358 82.5891 24.0541 120.928C39.9346 159.267 63.2109 194.102 92.5543 223.446C121.898 252.789 156.733 276.065 195.072 291.946C233.411 307.826 274.502 316 316 316V0H0Z"
+                    fill="#fff" />
+                </svg>
+              </div>
+
+              <!-- Icon + Bars Group -->
+              <div class="relative flex items-center justify-center">
+                <!-- Bars -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-25 sm:w-45 md:w-73 h-px bg-[#76A63C] top-0 z-20">
+                </div>
+                <div
+                  class="absolute left-1/2 -translate-x-1/2 w-45 sm:w-55 md:w-121.25 h-px bg-[#76A63C] top-1/2 -translate-y-1/2">
+                </div>
+                <div class="absolute left-1/2 -translate-x-1/2 w-25 sm:w-45 md:w-73 h-px bg-[#76A63C] bottom-0 z-20">
+                </div>
+
+                <!-- Icon -->
+                <div
+                  class="w-24 h-24 md:w-32 md:h-32 lg:w-36 lg:h-36 bg-white rounded-full flex items-center justify-center relative z-10">
+                  <img src="assets/images/restoration-dot-circle.svg" alt="icon"
+                    class="w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16 object-contain">
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="w-full md:w-188 flex flex-col p-3 sm:p-6 md:p-12 self-start z-10">
+
+              <h3 class="text-2xl md:text-[32px] font-normal leading-[110%] text-green font-bogle uppercase mb-4">
+                Mold remediation & removal
+              </h3>
+
+              <p class="text-gray3 text-[14px] md:text-base font-normal leading-[130%] font-farro mb-6 max-w-164">
+                Black mold testing. Air quality concerns. HVAC contamination. Mold buyers are usually in research phase
+                — they need credentials, certifications, and trust signals upfront. The page is designed for slow
+                scrolling, deep reading, and credential verification.
+              </p>
+
+              <div
+                class="flex flex-wrap gap-1 sm:gap-2 font-farro text-[12px] sm:text-[14px] md:text-base font-normal leading-[130%]">
+                <span class="bg-soft-green text-green px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Mold remediation
+                </span>
+                <span class="bg-soft-green text-green px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Black mold removal
+                </span>
+                <span class="bg-soft-green text-green px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Mold testing services
+                </span>
+                <span class="bg-soft-green text-green px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Air quality testing
+                </span>
+                <span class="bg-soft-green text-green px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Attic mold remediation
+                </span>
+                <span class="bg-soft-green text-green px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Basement mold removal cost
+                </span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Purple card -->
+        <div
+          class="restoration-card-wrapper restoration-svg-anm sticky top-25 hover:scale-101 transition-transform duration-500 ease-out will-change-transform">
+          <div
+            class="restoration-card bg-white rounded-xl sm:rounded-2xl md:rounded-4xl border-2 border-[#E8D2FF] flex flex-col md:flex-row items-center md:items-start relative overflow-hidden">
+
+            <!-- Left Side -->
+            <div
+              class="bg-[#F9F3FF] w-full md:w-188 flex items-center justify-center relative min-h-45 sm:min-h-65 md:min-h-103.75 self-stretch overflow-hidden ">
+              <!-- bottom half section -->
+              <div
+                class="leaf leaf-left absolute bottom-0 left-0 pointer-events-none w-25 sm:w-40 md:w-46 aspect-square">
+                <svg viewBox="0 0 316 316" class="w-full h-full">
+                  <path
+                    d="M316 316C316 274.502 307.826 233.411 291.946 195.072C276.065 156.733 252.789 121.898 223.446 92.5543C194.102 63.2109 159.267 39.9346 120.928 24.0541C82.5891 8.17358 41.4977 -1.81392e-06 0 0V316H316Z"
+                    fill="#fff" />
+                </svg>
+              </div>
+
+              <!-- top half circle shape -->
+              <div
+                class="leaf leaf-right absolute top-0 right-0 pointer-events-none w-25 sm:w-40 md:w-46 aspect-square">
+                <svg viewBox="0 0 316 316" class="w-full h-full">
+                  <path
+                    d="M0 0C0 41.4977 8.17358 82.5891 24.0541 120.928C39.9346 159.267 63.2109 194.102 92.5543 223.446C121.898 252.789 156.733 276.065 195.072 291.946C233.411 307.826 274.502 316 316 316V0H0Z"
+                    fill="#fff" />
+                </svg>
+              </div>
+
+              <!-- Icon + Bars Group -->
+              <div class="relative flex items-center justify-center">
+                <!-- Bars -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-25 sm:w-45 md:w-73 h-px bg-[#7F00FF] top-0 z-20">
+                </div>
+                <div
+                  class="absolute left-1/2 -translate-x-1/2 w-45 sm:w-55 md:w-121.25 h-px bg-[#7F00FF] top-1/2 -translate-y-1/2">
+                </div>
+                <div class="absolute left-1/2 -translate-x-1/2 w-25 sm:w-45 md:w-73 h-px bg-[#7F00FF] bottom-0 z-20">
+                </div>
+
+                <!-- Icon -->
+                <div
+                  class="w-24 h-24 md:w-32 md:h-32 lg:w-36 lg:h-36 bg-white rounded-full flex items-center justify-center relative z-10">
+                  <img src="assets/images/restoration-purple-bolt.svg" alt="icon"
+                    class="w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16 object-contain">
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="w-full md:w-188 flex flex-col p-3 sm:p-6 md:p-12 self-start z-10">
+
+              <h3 class="text-2xl md:text-[32px] font-normal leading-[110%] text-[#5100A2] font-bogle uppercase mb-4">
+                Storm & flood damage cleanup
+              </h3>
+
+              <p class="text-gray3 text-[14px] md:text-base font-normal leading-[130%] font-farro mb-6 max-w-164">
+                Hurricane response. Tornado damage. Wind & hail repair. Sewage backup. Search volume spikes 4-6x for 48
+                hours during storm events. Your hosting and page structure have to handle that surge — and we test for
+                it before launch.
+              </p>
+
+              <div
+                class="flex flex-wrap gap-1 sm:gap-2 font-farro text-[12px] sm:text-[14px] md:text-base font-normal leading-[130%]">
+                <span class="bg-[#F9F3FF] text-[#5100A2] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Storm damage cleanup
+                </span>
+                <span class="bg-[#F9F3FF] text-[#5100A2] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Flood damage restoration
+                </span>
+                <span class="bg-[#F9F3FF] text-[#5100A2] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Hurricane cleanup services
+                </span>
+                <span class="bg-[#F9F3FF] text-[#5100A2] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Sewage backup removal
+                </span>
+                <span class="bg-[#F9F3FF] text-[#5100A2] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Tornado damage repair
+                </span>
+                <span class="bg-[#F9F3FF] text-[#5100A2] px-2 py-1.5 sm:px-3 sm:py-2 rounded-[100px]">
+                  Wind damage restoration
+                </span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+
+  </section>
+  <!--  four restoration section  -->
+
+  <!-- Crisis ready section -->
+  <section class="bg-dark py-12 sm:py-14 md:py-16 lg:py-24 common-paragraph">
+    <div class="container">
+      <div class="text-center max-w-184 mx-auto mb-8 sm:mb-12 md:mb-16 font-bogle ">
+        <div
+          class="inline-block bg-orange/16 text-orange text-sm md:text-base lg:text-xl font-normal uppercase px-3 py-1 rounded-full mb-6">
+          Crisis-Ready Content
+        </div>
+        <h2
+          class="text-center text-[32px] sm:text-[50px] md:text-[64px] font-normal leading-[100%] text-white uppercase">
+          "What do I do right now?" — built into your site
+        </h2>
+        <p
+          class="text-center text-[#97A1AE] text-[14px] sm:text-base font-normal leading-[130%] mt-2 sm:mt-4 font-farro  mx-auto">
+          Your future customers Google this exact question while in crisis. We design educational sections that own
+          those searches and position your brand as the expert.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4  gap-y-5 gap-x-4 md:gap-x-12  font-bogle">
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="w-15 md:w-18 p-3 md:p-5 bg-orange text-dark text-[32px] font-normal leading-[100%] rounded-xl sm:rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            1
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-3 md:mb-4 text-white max-w-85">
+            Shut off the water source if it's safe to do so
+          </h3>
+          <p class="text-[#97A1AE] text-sm md:text-base font-normal leading-[130%] font-farro">
+            Main shutoff valve is usually near the water meter or where the line enters the home. If you can't find it,
+            skip ahead — the next step matters more.
+          </p>
+        </div>
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="w-15 md:w-18 p-3 md:p-5 bg-orange text-dark text-[32px] font-normal leading-[100%] rounded-xl sm:rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            2
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-3 md:mb-4 text-white max-w-85">
+            Cut electricity to the affected area
+          </h3>
+          <p class="text-[#97A1AE] text-sm md:text-base font-normal leading-[130%] font-farro">
+            If water is anywhere near outlets or the panel, flip the breaker. Don't stand in water and reach for a
+            switch.
+          </p>
+        </div>
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="w-15 md:w-18 p-3 md:p-5 bg-orange text-dark text-[32px] font-normal leading-[100%] rounded-xl sm:rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            3
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-3 md:mb-4 text-white max-w-85">
+            Call us — every minute matters for mitigation
+          </h3>
+          <p class="text-[#97A1AE] text-sm md:text-base font-normal leading-[130%] font-farro">
+            Standing water becomes mold within 24-48 hours. We're on-site within 60 minutes for most service areas. Your
+            insurance company expects you to call a mitigation company immediately — that's us.
+          </p>
+        </div>
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="w-15 md:w-18 p-3 md:p-5 bg-orange text-dark text-[32px] font-normal leading-[100%] rounded-xl sm:rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            4
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-3 md:mb-4 text-white max-w-85">
+            Document everything before cleanup
+          </h3>
+          <p class="text-[#97A1AE] text-[13px] md:text-[14px] font-normal leading-[130%] font-farro">
+            Photos, videos, timestamps. Your insurance claim depends on it. We'll guide you through documentation when
+            we arrive & it's part of our standard intake.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <!-- Crisis ready section -->
+
+  <!-- Your competetion edge section -->
+  <section class="bg-white py-12 sm:py-14 md:py-16 lg:py-24 common-paragraph">
+    <div class="container">
+
+      <div class="text-center  mb-8 sm:mb-12 md:mb-16 max-w-248 mx-auto font-bogle">
+        <div
+          class="inline-block bg-soft-orange text-orange text-sm md:text-base lg:text-xl font-normal uppercase px-3 py-1 rounded-full mb-6">
+          Your Competitive Edge
+        </div>
+        <h2
+          class="text-center text-[32px] sm:text-[50px] md:text-[64px] font-normal leading-[100%] text-dark uppercase">
+          Insurance navigation page — built into every restoration site
+        </h2>
+        <p
+          class="text-center text-gray3 text-[14px] sm:text-base font-normal leading-[130%] mt-2 sm:mt-4 font-farro  mx-auto">
+          Most restoration websites just talk about insurance. We design a page that actually helps customers navigate
+          it — your single biggest trust differentiator at launch.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-y-6  gap-x-4 md:gap-y-12 md:gap-x-12 font-bogle">
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="p-3 sm:p-4 md:p-6 bg-soft-orange rounded-xl sm:rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            <img src="assets/images/restoration-red-paper.svg" alt="icon"
+              class="w-8 h-8 sm:w-12 sm:h-12 md:w-full md:h-full object-contain">
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-3 md:mb-4 text-dark">Direct
+            Insurance
+            Billing List</h3>
+          <p class="text-center text-gray3 text-sm md:text-base font-normal leading-[130%] font-farro max-w-117.5">
+            A page listing every major insurance company you work with — so visitors searching for "[insurance company]
+            approved restoration" find you.
+          </p>
+        </div>
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="p-3 sm:p-4 md:p-6 bg-soft-orange rounded-xl sm:rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            <img src="assets/images/restoration-red-document.svg" alt="icon"
+              class="w-8 h-8 sm:w-12 sm:h-12 md:w-full md:h-full object-contain">
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-3 md:mb-4 text-dark">Claim
+            Assistance
+            Walkthrough</h3>
+          <p class="text-center text-gray3 text-sm md:text-base font-normal leading-[130%] font-farro max-w-117.5">
+            Step-by-step content explaining how to file a claim. Captures research-stage queries like "how to file an
+            insurance claim for water damage."
+          </p>
+        </div>
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="p-3 sm:p-4 md:p-6 bg-soft-orange rounded-xl sm:rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            <img src="assets/images/restoration-red-heart.svg" alt="icon"
+              class="w-8 h-8 sm:w-12 sm:h-12 md:w-full md:h-full object-contain">
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-3 md:mb-4 text-dark">Adjuster
+            Relationship
+            Section</h3>
+          <p class="text-center text-gray3 text-sm md:text-base font-normal leading-[130%] font-farro max-w-117.5">
+            Showcases your established relationships with local adjusters. Trust signal that converts
+            insurance-conscious customers immediately.
+          </p>
+        </div>
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="p-3 sm:p-4 md:p-6 bg-soft-orange rounded-xl sm:rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            <img src="assets/images/restoration-red-folder.svg" alt="icon"
+              class="w-8 h-8 sm:w-12 sm:h-12 md:w-full md:h-full object-contain">
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-3 md:mb-4 text-dark">Documentation
+            Hub</h3>
+          <p class="text-center text-gray3 text-sm md:text-base font-normal leading-[130%] font-farro max-w-117.5">
+            Downloadable checklists and what-to-photograph guides. Helps with claims AND positions your site as a
+            resource, not just a service page.
+          </p>
+        </div>
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="p-3 sm:p-4 md:p-6 bg-soft-orange rounded-xl sm:rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            <img src="assets/images/restoration-red-sheild.svg" alt="icon"
+              class="w-8 h-8 sm:w-12 sm:h-12 md:w-full md:h-full object-contain">
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-3 md:mb-4 text-dark">Coverage Gap
+            Content
+          </h3>
+          <p class="text-center text-gray3 text-sm md:text-base font-normal leading-[130%] font-farro max-w-117.5">
+            Educational content estimating what insurance covers vs out-of-pocket. Reduces phone-call objections before
+            they happen.
+          </p>
+        </div>
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="p-3 sm:p-4 md:p-6 bg-soft-orange rounded-xl sm:rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            <img src="assets/images/restoration-red-coins.svg" alt="icon"
+              class="w-8 h-8 sm:w-12 sm:h-12 md:w-full md:h-full object-contain">
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-3 md:mb-4 text-dark">
+            "Out-of-Pocket"
+            Landing Page</h3>
+          <p class="text-center text-gray3 text-sm md:text-base font-normal leading-[130%] font-farro max-w-117.5">
+            For uninsured or denied-claim customers. The page is structured to target queries like "water damage
+            restoration cost without insurance."
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <!-- Your competetion edge section -->
+
+  <!-- whats included whats not- section -->
+  <section class="bg-dark py-12 sm:py-14 md:py-16 lg:py-24 common-paragraph ">
+    <div class="container">
+      <div class="grid lg:grid-cols-3 gap-6 md:gap-8 font-bogle">
+
+        <div class="flex flex-col items-center md:items-start justify-center md:justify-start lg:pr-4">
+          <div
+            class="flex justify-center md:inline-block bg-[#fe522929] text-orange text-sm md:text-base lg:text-xl font-normal uppercase px-3 py-1 rounded-full mb-4 md:mb-6">
+            Clear Scope
+          </div>
+          <h2
+            class="md:text-start text-center w-full text-[32px] sm:text-[50px] md:text-[64px] font-normal leading-[100%] text-white uppercase mb-4 md:mb-6">
+            What's Included & What's Not
+          </h2>
+          <p class="md:text-start text-center w-full text-[#97A1AE] text-[14px] sm:text-base font-normal leading-[130%] font-farro">
+            Honest scoping beats vague promises. Here's exactly what your $999 covers — and what falls outside the
+            package.
+          </p>
+        </div>
+
+        <div
+          class="bg-transparent text-white rounded-xl sm:rounded-2xl md:rounded-3xl p-2 sm:p-5 md:p-8 flex flex-col justify-between border border-dark2">
+          <div>
+            <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-6 pl-2 sm:pl-0 mt-4 sm:mt-0 ">
+              Included in $999
+            </h3>
+            <ul class="space-y-1 md:space-y-2 text-[#97A1AE] font-farro">
+              <li
+                class="text-[14px] md:text-base leading-[130%] md:leading-[150%] flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-green-check.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Custom website design + development</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base leading-[130%] md:leading-[150%] flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-green-check.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Restoration brand identity + logo</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base leading-[130%] md:leading-[150%] flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-green-check.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>4 service-specific landing pages</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base leading-[130%] md:leading-[150%] flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-green-check.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Insurance navigation page</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base leading-[130%] md:leading-[150%] flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-green-check.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>"What to do right now" emergency content sections</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base leading-[130%] md:leading-[150%] flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-green-check.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>On-page SEO setup (meta tags, schema, sitemap, internal links)</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base leading-[130%] md:leading-[150%] flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-green-check.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Mobile-first responsive design</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base leading-[130%] md:leading-[150%] flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-green-check.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Page-speed optimization</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base leading-[130%] md:leading-[150%] flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-green-check.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Google Business Profile setup & initial optimization</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base leading-[130%] md:leading-[150%] flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-green-check.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>30-day post-launch support for technical issues</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base leading-[130%] md:leading-[150%] flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-green-check.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>CMS training so you can update content yourself</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="bg-transparent text-white rounded-xl sm:rounded-2xl md:rounded-3xl p-2 sm:p-5 md:p-8 flex flex-col justify-between border border-dark2">
+          <div>
+            <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase mb-6 pl-2 sm:pl-0 mt-4 sm:mt-0 ">
+              Not Included
+            </h3>
+            <ul class="space-y-1 md:space-y-2 text-[#97A1AE] font-farro mb-6">
+              <li class="text-[14px] md:text-base flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-red-cross.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Ongoing SEO retainer or monthly link-building</span>
+              </li>
+              <li class="text-[14px] md:text-base flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-red-cross.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Active backlink outreach to plumbers, agents, roofers</span>
+              </li>
+              <li class="text-[14px] md:text-base flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-red-cross.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Monthly ranking reports or keyword tracking</span>
+              </li>
+              <li class="text-[14px] md:text-base flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-red-cross.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Google Ads / PPC management</span>
+              </li>
+              <li class="text-[14px] md:text-base flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-red-cross.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>New blog posts or content writing after launch</span>
+              </li>
+              <li class="text-[14px] md:text-base flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-red-cross.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Active review acquisition campaigns</span>
+              </li>
+              <li class="text-[14px] md:text-base flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-red-cross.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Social media management</span>
+              </li>
+              <li class="text-[14px] md:text-base flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-red-cross.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Email marketing setup or automation</span>
+              </li>
+              <li class="text-[14px] md:text-base flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-red-cross.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Hosting, domain, or third-party software fees</span>
+              </li>
+              <li class="text-[14px] md:text-base flex items-start gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-0.5">
+                  <img src="assets/images/restoration-red-cross.svg" alt="icon" class="w-4 h-4 sm:w-6 sm:h-6">
+                </span>
+                <span>Major site overhauls after the 30-day support window</span>
+              </li>
+            </ul>
+            <p class="text-sm md:text-base text-[#97A1AE] font-normal leading-5.25 sm:leading-6 font-farro">
+              These are valuable services — they're just not part of the $999 package. We can refer you to specialists
+              or you can run them in-house.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- whats included whats not- section -->
+
+  <!-- Four emergencing four landing pages section -->
+  <section class="bg-white py-12 sm:py-14 md:py-16 lg:py-24 common-paragraph">
+    <div class="container">
+      <div class="grid lg:grid-cols-2 gap-6 md:gap-8  font-bogle">
+
+        <div class="max-w-184 rounded-xl sm:rounded-2xl md:rounded-3xl overflow-hidden group">
+          <img src="assets/images/restoration-person-working.png" alt="Restoration contractor at work"
+            class="w-full h-auto object-cover rounded-xl sm:rounded-2xl md:rounded-3xl transition-transform duration-500 ease-linear group-hover:scale-105">
+        </div>
+
+        <div class="flex flex-col items-start justify-center">
+
+          <div
+            class="inline-block bg-soft-orange text-[#C42904] text-sm md:text-base lg:text-xl font-normal uppercase px-3 py-1 rounded-full mb-4 md:mb-6">
+            Four Emergencies, Four Landing Pages
+          </div>
+
+          <h2
+            class="text-start text-[32px] sm:text-[50px] md:text-[64px] font-normal leading-[100%] text-dark uppercase mb-4 md:mb-6">
+            IICRC, EPA & insurance partner badges — placed where they convert
+          </h2>
+
+          <p class="text-start text-gray3 text-[14px] sm:text-base font-normal leading-[130%] mb-6 font-farro">
+            Most restoration sites bury credentials in the footer. We design yours into the hero, service pages, and
+            contact form — wherever the buyer is making a decision.
+          </p>
+
+          <div class="flex flex-wrap gap-2 mb-6 font-farro">
+            <div
+              class="bg-soft-orange text-[#D2330D] text-[12px] sm:text-base font-normal leading-[130%] px-2 sm:px-3 py-1 sm:py-2 rounded-full capitalize">
+              IICRC certified firm
+            </div>
+            <div
+              class="bg-soft-orange text-[#D2330D] text-[12px] sm:text-base font-normal leading-[130%] px-2 sm:px-3 py-1 sm:py-2 rounded-full capitalize">
+              EPA lead-safe certified
+            </div>
+            <div
+              class="bg-soft-orange text-[#D2330D] text-[12px] sm:text-base font-normal leading-[130%] px-2 sm:px-3 py-1 sm:py-2 rounded-full capitalize">
+              RIA member
+            </div>
+            <div
+              class="bg-soft-orange text-[#D2330D] text-[12px] sm:text-base font-normal leading-[130%] px-2 sm:px-3 py-1 sm:py-2 rounded-full capitalize">
+              BBB A+ rated
+            </div>
+            <div
+              class="bg-soft-orange text-[#D2330D] text-[12px] sm:text-base font-normal leading-[130%] px-2 sm:px-3 py-1 sm:py-2 rounded-full capitalize">
+              Licensed & insured
+            </div>
+            <div
+              class="bg-soft-orange text-[#D2330D] text-[12px] sm:text-base font-normal leading-[130%] px-2 sm:px-3 py-1 sm:py-2 rounded-full capitalize">
+              24/7 emergency response
+            </div>
+          </div>
+
+          <p class="text-start text-gray3 text-[14px] sm:text-base font-normal leading-[130%] mb-6 md:mb-8 font-farro">
+            We also build dedicated certification pages with proper on-page SEO — each one is structured to compete for
+            searches like "IICRC certified water damage company [city]" and "lead-safe certified contractor near me."
+          </p>
+
+          <a href="contact.html"
+            class="inline-flex items-center justify-center px-6 py-2 sm:px-8 sm:py-4 rounded-[100px] mega-reveal-btn relative overflow-hidden bg-orange text-white font-normal leading-[100px] transition-colors uppercase">
+            <div class="text-mask h-6 sm:h-7 overflow-hidden flex flex-col">
+              <span class="t-up text-base sm:text-xl font-medium text-white">
+                Book a free 15-min call
+              </span>
+              <span class="t-down text-base sm:text-xl font-medium text-white">
+                Book a free 15-min call
+              </span>
+            </div>
+          </a>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- Four emergencing four landing pages section -->
+
+  <!-- pricing table section -->
+  <section
+    class="bg-gray2 py-12 sm:py-14 md:py-16 lg:py-24 relative overflow-hidden common-paragraph restoration-svg-anm">
+
+    <!-- bottom half section -->
+    <div class="leaf leaf-left absolute bottom-0 left-0 pointer-events-none w-24 sm:w-32 md:w-48 lg:w-79 aspect-square">
+      <svg viewBox="0 0 316 316" class="w-full h-full">
+        <path
+          d="M316 316C316 274.502 307.826 233.411 291.946 195.072C276.065 156.733 252.789 121.898 223.446 92.5543C194.102 63.2109 159.267 39.9346 120.928 24.0541C82.5891 8.17358 41.4977 -1.81392e-06 0 0V316H316Z"
+          fill="#fff" />
+      </svg>
+    </div>
+
+    <!-- top half circle shape -->
+    <div class="leaf leaf-right absolute top-0 right-0 pointer-events-none w-24 sm:w-32 md:w-48 lg:w-79 aspect-square">
+      <svg viewBox="0 0 316 316" class="w-full h-full">
+        <path
+          d="M0 0C0 41.4977 8.17358 82.5891 24.0541 120.928C39.9346 159.267 63.2109 194.102 92.5543 223.446C121.898 252.789 156.733 276.065 195.072 291.946C233.411 307.826 274.502 316 316 316V0H0Z"
+          fill="#fff" />
+      </svg>
+    </div>
+
+    <div class="container relative z-10">
+
+      <div class="text-center max-w-248 mx-auto mb-8 sm:mb-12 md:mb-16 font-bogle">
+        <h2
+          class="text-center text-[32px] sm:text-[50px] md:text-[64px] font-normal leading-[100%] text-dark uppercase">
+          Everything for restoration website launch — one fixed price
+        </h2>
+        <p
+          class="text-center text-gray3 text-[14px] sm:text-base font-normal leading-[130%] mt-2 sm:mt-4 font-farro">
+          A complete website launch in 14 days. No hidden upsells, no monthly retainer fees.
+        </p>
+      </div>
+
+      <div class="max-w-248 mx-auto flex flex-col  font-farro text-gray3">
+
+        <div class="flex justify-between items-center bg-white  px-4 py-3 rounded-xl">
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">Restoration brand identity + logo</span>
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">$300+</span>
+        </div>
+
+        <div class="flex justify-between items-center bg-transparent  px-4 py-3 rounded-xl">
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">Custom website (8+ pages,
+            mobile-first)</span>
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">$1,400+</span>
+        </div>
+
+        <div class="flex justify-between items-center bg-white  px-4 py-3 rounded-xl">
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">4 service-specific landing pages (water,
+            fire, mold,
+            storm)</span>
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">$600+</span>
+        </div>
+
+        <div class="flex justify-between items-center bg-transparent  px-4 py-3 rounded-xl">
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">SEO content + on-page optimization</span>
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">$500+</span>
+        </div>
+
+        <div class="flex justify-between items-center bg-white  px-4 py-3 rounded-xl">
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">Google Business Profile setup &
+            optimization</span>
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">$300+</span>
+        </div>
+
+        <div class="flex justify-between items-center bg-transparent  px-4 py-3 rounded-xl">
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">Insurance navigation page
+            (industry-specific)</span>
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">$400+</span>
+        </div>
+
+        <div class="flex justify-between items-center bg-white  px-4 py-3 rounded-xl">
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">30-day post-launch support</span>
+          <span class="text-[14px] sm:text-base font-normal leading-[130%]">$200+</span>
+        </div>
+
+        <div class="flex justify-between items-center bg-transparent  px-4 py-3 rounded-xl">
+          <span class="text-[14px] sm:text-base font-bold text-gray3 leading-[130%] capitalize">Total elsewhere</span>
+          <span class="text-[14px] sm:text-base font-bold text-gray3  leading-[130%]">$3,700+</span>
+        </div>
+
+        <div class="flex justify-between items-center bg-gray3 px-4 py-3 rounded-xl">
+          <span class="text-white text-[14px] sm:text-base leading-[130%]">Pixxen Restoration
+            Pack</span>
+          <span class="text-white text-[14px] sm:text-base font-bold  leading-[130%]">$999</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <!-- pricing table section -->
+
+  <!-- Design feature section -->
+  <section class="bg-white py-12 sm:py-14 md:py-16 lg:py-24 common-paragraph">
+    <div class="container">
+
+      <div class="text-center max-w-248 mx-auto mb-8 sm:mb-12 md:mb-16 font-bogle">
+        <div
+          class="inline-block bg-soft-orange text-orange text-sm md:text-base lg:text-xl font-normal uppercase px-3 py-1 rounded-full mb-4 md:mb-6 ">
+          Design Feature
+        </div>
+        <h2
+          class="text-center md:text-center text-[32px] sm:text-[50px] md:text-[64px] font-normal leading-[100%] text-dark uppercase">
+          Designed to attract local backlinks (without us doing outreach)
+        </h2>
+        <p
+          class="text-center md:text-center text-gray3 text-[14px] sm:text-base font-normal leading-[130%] mt-2 sm:mt-4 font-farro ">
+          Restoration is a referral business. We design partner-friendly pages on your site that make link exchanges
+          easy when you reach out to plumbers, insurance agents, and roofers — actual outreach is on you.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 mb-8 sm:mb-12 md:mb-16 font-bogle">
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="p-3 sm:p-4 md:p-6 bg-soft-orange rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            <img src="assets/images/restoration-wrench.svg" alt="icon"
+              class="w-8 h-8 sm:w-12 sm:h-12 md:w-auto md:h-auto">
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[110%] uppercase mb-3 md:mb-4 text-dark">Plumbers</h3>
+          <p class="text-gray3 text-[14px] md:text-base font-normal leading-[130%] font-farro max-w-85">
+            First on the scene for burst pipes. We design partner-page templates ready for cross-linking.
+          </p>
+        </div>
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="p-3 sm:p-4 md:p-6 bg-soft-orange rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            <img src="assets/images/restoration-red-sheild.svg" alt="icon"
+              class="w-8 h-8 sm:w-12 sm:h-12 md:w-auto md:h-auto">
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[110%] uppercase mb-3 md:mb-4 text-dark">Insurance
+            Agents</h3>
+          <p class="text-gray3 text-[14px] md:text-base font-normal leading-[130%] font-farro max-w-85">
+            Designed credibility content so agents have a reason to add you to their preferred-vendor list.
+          </p>
+        </div>
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="p-3 sm:p-4 md:p-6 bg-soft-orange rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            <img src="assets/images/restoration-roof.svg" alt="icon"
+              class="w-8 h-8 sm:w-12 sm:h-12 md:w-auto md:h-auto">
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[110%] uppercase mb-3 md:mb-4 text-dark">Roofers</h3>
+          <p class="text-gray3 text-[14px] md:text-base font-normal leading-[130%] font-farro max-w-85">
+            Storm damage = roof + interior. Partner pages built so reciprocal linking feels natural.
+          </p>
+        </div>
+
+        <div class="text-center flex flex-col items-center">
+          <div
+            class="p-3 sm:p-4 md:p-6 bg-soft-orange rounded-2xl md:rounded-3xl flex items-center justify-center mb-3 sm:mb-4 md:mb-6">
+            <img src="assets/images/restoration-building.svg" alt="icon"
+              class="w-8 h-8 sm:w-12 sm:h-12 md:w-auto md:h-auto">
+          </div>
+          <h3 class="text-2xl md:text-[32px] font-normal leading-[110%] uppercase mb-3 md:mb-4 text-dark">Property
+            Managers</h3>
+          <p class="text-gray3 text-[14px] md:text-base font-normal leading-[130%] font-farro max-w-85">
+            Multi-unit accounts pay 5-10x residential. We design a B2B-friendly contact path.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="text-center md:text-center max-w-248 mx-auto font-farro">
+        <p class="text-gray3 text-[14px] sm:text-base font-normal leading-[130%] max-w-248 mx-auto">
+          To be clear: we design the pages, not the partnerships. Active outreach to build these relationships is
+          something you (or an SEO retainer agency) handle after launch. We give you a website that's ready when those
+          links come in.
+        </p>
+      </div>
+
+    </div>
+  </section>
+  <!-- Design feature section -->
+
+  <!-- Price Plan section  -->
+  <section class="bg-gray2 py-12 sm:py-14 md:py-16 lg:py-24 common-paragraph">
+    <div class="container">
+
+      <div class="text-center max-w-248 mx-auto mb-8 sm:mb-12 md:mb-16 font-bogle">
+        <h2 class="text-[32px] sm:text-[50px] md:text-[64px] font-normal leading-[100%] text-dark uppercase">
+          What Your Website Does at Launch - And What Comes Next
+        </h2>
+        <p class="text-gray3 text-[14px] sm:text-base font-normal leading-[130%] mt-2 sm:mt-4 font-farro ">
+          Honest expectations on the SEO side. Here's exactly what your site is doing on day one — and what determines
+          how it performs over time.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-3 md:gap-6 max-w-248 mx-auto mb-5 sm:mb-8 md:mb-12 font-bogle">
+        <div
+          class="bg-dark text-white rounded-xl sm:rounded-2xl md:rounded-3xl p-2 sm:p-5 md:p-8 flex flex-col justify-between border border-dark2">
+          <div>
+            <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase pl-2 sm:pl-0 mt-4 sm:mt-0 mb-6">
+              At Launch (Pixxen Delivers)
+            </h3>
+
+            <ul class="space-y-2 md:space-y-4 text-[#97A1AE] font-farro pb-4 sm:pb-0">
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#97A1AE" />
+                  </svg>
+                </span>
+                <span>Site indexed by Google within 24-48 hours</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#97A1AE" />
+                  </svg>
+                </span>
+                <span>All meta tags, schema, sitemap, robots.txt configured</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#97A1AE" />
+                  </svg>
+                </span>
+                <span>Page speed optimized for mobile-first ranking</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#97A1AE" />
+                  </svg>
+                </span>
+                <span>GBP set up with restoration-specific categories</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#97A1AE" />
+                  </svg>
+                </span>
+                <span>Insurance, certification, and service pages structured for search</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#97A1AE" />
+                  </svg>
+                </span>
+                <span>On-page SEO foundation done correctly from day one</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="bg-white text-dark rounded-xl sm:rounded-2xl md:rounded-3xl p-2 sm:p-5 md:p-8  flex flex-col justify-between border border-white">
+          <div>
+            <h3 class="text-2xl md:text-[32px] font-normal leading-[100%] uppercase pl-2 sm:pl-0 mt-4 sm:mt-0 mb-6">
+              AFTER LAUNCH (NOT IN $999)
+            </h3>
+
+            <ul class="space-y-2 md:space-y-4 text-gray3 font-farro pb-4 sm:pb-0">
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#566477" />
+                  </svg>
+                </span>
+                <span>Building local backlinks through outreach</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#566477" />
+                  </svg>
+                </span>
+                <span>Publishing fresh content monthly</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#566477" />
+                  </svg>
+                </span>
+                <span>Collecting customer reviews on Google</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#566477" />
+                  </svg>
+                </span>
+                <span>Tracking keyword rankings month over month</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#566477" />
+                  </svg>
+                </span>
+                <span>Adjusting on-page SEO based on competitor moves</span>
+              </li>
+              <li
+                class="text-[14px] md:text-base flex items-center leading-[130%] md:leading-[150%] gap-1 sm:gap-2 md:gap-3">
+                <span class="shrink-0 pt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="w-4 h-4 sm:w-6 sm:h-6">
+                    <path d="M19 5.00689L9.47721 20L5 12.9508L6.74701 11.944L9.47621 16.2422L17.253 4L19 5.00689Z"
+                      fill="#566477" />
+                  </svg>
+                </span>
+                <span>Optional: an SEO retainer (not currently offered by Pixxen)</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center md:text-center max-w-248 mx-auto font-farro">
+        <p class="text-gray3 text-[14px] sm:text-base font-normal leading-[130%]">
+          <span class="font-bold">The honest truth about restoration SEO:</span> A great website foundation is necessary
+          but not sufficient. Most restoration owners who reach the local 3-pack do it by combining a strong website
+          (what we provide) with consistent monthly SEO effort done in-house, by a contractor, or by a separate SEO
+          agency. We give you a site that's ready to rank.
+        </p>
+      </div>
+
+    </div>
+  </section>
+  <!-- Price Plan section  -->
+
+  <!-- FAQ Section -->
+  <section class="bg-offwhite text-navy py-12 sm:py-14 md:py-16 lg:py-24 font-bogle common-pragraph">
+    <div class="container">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Left -->
+        <div class="lg:col-span-6">
+          <h2 class="text-[32px] sm:[50px] lg:text-start text-center md:text-[64px] text-dark font-normal leading-[100%] uppercase">
+            Questions restoration owners actually ask
+          </h2>
+        </div>
+
+        <!-- Right -->
+        <div class="lg:col-span-6 grid gap-3">
+          <!-- ITEM -->
+          <div class="restoration-faq-item p-4 md:p-6 rounded-xl md:rounded-2xl cursor-pointer  bg-gray2">
+            <h3 class="restoration-faq-trigger w-full  flex justify-between items-center text-left ">
+              <span class="text-lg sm:text-xl md:text-2xl font-normal leading-[100%] cursor-pointer">
+                Will the new site work with my existing POS and reservation system?
+              </span>
+              <span class="restoration-faq-icon flex items-center justify-center cursor-pointer shrink-0">
+                <svg class="restoration-faq-plus w-4 h-4 sm:w-6 sm:h-6 md:w-7 md:h-7" xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 28 28" fill="none">
+                  <rect class="vertical-line" x="13" y="3" width="2" height="22" fill="#11171F" />
+                  <rect x="25" y="13" width="2" height="22" transform="rotate(90 25 13)" fill="#11171F" />
+                </svg>
+              </span>
+            </h3>
+
+            <div class="restoration-faq-content">
+              <div class="pb-4 text-dark2 text-[14px] md:text-base font-light font-farro mt-4">
+                Very little. We handle the technical setup, updates, and
+                maintenance, so you can focus on running your business. We’ll
+                also provide guidance whenever you need it.
+              </div>
+            </div>
+          </div>
+          <!-- ITEM -->
+          <div class="restoration-faq-item p-4 md:p-6 rounded-xl md:rounded-2xl cursor-pointer  bg-gray2">
+            <h3 class="restoration-faq-trigger w-full  flex justify-between items-center text-left ">
+              <span class="text-lg sm:text-xl md:text-2xl font-normal leading-[100%] cursor-pointer">
+                Why isn't ongoing SEO included?
+              </span>
+              <span class="restoration-faq-icon flex items-center justify-center cursor-pointer shrink-0">
+                <svg class="restoration-faq-plus w-4 h-4 sm:w-6 sm:h-6 md:w-7 md:h-7" xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 28 28" fill="none">
+                  <rect class="vertical-line" x="13" y="3" width="2" height="22" fill="#11171F" />
+                  <rect x="25" y="13" width="2" height="22" transform="rotate(90 25 13)" fill="#11171F" />
+                </svg>
+              </span>
+            </h3>
+
+            <div class="restoration-faq-content">
+              <div class="pb-4 text-dark2 text-[14px] md:text-base font-light font-farro mt-4">
+                Very little. We handle the technical setup, updates, and
+                maintenance, so you can focus on running your business. We’ll
+                also provide guidance whenever you need it.
+              </div>
+            </div>
+          </div>
+          <!-- ITEM -->
+          <div class="restoration-faq-item p-4 md:p-6 rounded-xl md:rounded-2xl cursor-pointer  bg-gray2">
+            <h3 class="restoration-faq-trigger w-full  flex justify-between items-center text-left ">
+              <span class="text-lg sm:text-xl md:text-2xl font-normal leading-[100%] cursor-pointer">
+                Do you understand the IICRC and insurance industry side?
+              </span>
+              <span class="restoration-faq-icon flex items-center justify-center cursor-pointer shrink-0">
+                <svg class="restoration-faq-plus w-4 h-4 sm:w-6 sm:h-6 md:w-7 md:h-7" xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 28 28" fill="none">
+                  <rect class="vertical-line" x="13" y="3" width="2" height="22" fill="#11171F" />
+                  <rect x="25" y="13" width="2" height="22" transform="rotate(90 25 13)" fill="#11171F" />
+                </svg>
+              </span>
+            </h3>
+
+            <div class="restoration-faq-content">
+              <div class="pb-4 text-dark2 text-[14px] md:text-base font-light font-farro mt-4">
+                Very little. We handle the technical setup, updates, and
+                maintenance, so you can focus on running your business. We’ll
+                also provide guidance whenever you need it.
+              </div>
+            </div>
+          </div>
+          <!-- ITEM -->
+          <div class="restoration-faq-item p-4 md:p-6 rounded-xl md:rounded-2xl cursor-pointer  bg-gray2">
+            <h3 class="restoration-faq-trigger w-full  flex justify-between items-center text-left ">
+              <span class="text-lg sm:text-xl md:text-2xl font-normal leading-[100%] cursor-pointer">
+                Can the site handle storm-season traffic spikes?
+              </span>
+              <span class="restoration-faq-icon flex items-center justify-center cursor-pointer shrink-0">
+                <svg class="restoration-faq-plus w-4 h-4 sm:w-6 sm:h-6 md:w-7 md:h-7" xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 28 28" fill="none">
+                  <rect class="vertical-line" x="13" y="3" width="2" height="22" fill="#11171F" />
+                  <rect x="25" y="13" width="2" height="22" transform="rotate(90 25 13)" fill="#11171F" />
+                </svg>
+              </span>
+            </h3>
+
+            <div class="restoration-faq-content">
+              <div class="pb-4 text-dark2 text-[14px] md:text-base font-light font-farro mt-4">
+                Very little. We handle the technical setup, updates, and
+                maintenance, so you can focus on running your business. We’ll
+                also provide guidance whenever you need it.
+              </div>
+            </div>
+          </div>
+          <!-- ITEM -->
+          <div class="restoration-faq-item p-4 md:p-6 rounded-xl md:rounded-2xl cursor-pointer  bg-gray2">
+            <h3 class="restoration-faq-trigger w-full  flex justify-between items-center text-left ">
+              <span class="text-lg sm:text-xl md:text-2xl font-normal leading-[100%] cursor-pointer">
+                What happens to my existing rankings if I rebuild?
+              </span>
+              <span class="restoration-faq-icon flex items-center justify-center cursor-pointer shrink-0">
+                <svg class="restoration-faq-plus w-4 h-4 sm:w-6 sm:h-6 md:w-7 md:h-7" xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 28 28" fill="none">
+                  <rect class="vertical-line" x="13" y="3" width="2" height="22" fill="#11171F" />
+                  <rect x="25" y="13" width="2" height="22" transform="rotate(90 25 13)" fill="#11171F" />
+                </svg>
+              </span>
+            </h3>
+
+            <div class="restoration-faq-content">
+              <div class="pb-4 text-dark2 text-[14px] md:text-base font-light font-farro mt-4">
+                Very little. We handle the technical setup, updates, and
+                maintenance, so you can focus on running your business. We’ll
+                also provide guidance whenever you need it.
+              </div>
+            </div>
+          </div>
+          <!-- ITEM -->
+          <div class="restoration-faq-item p-4 md:p-6 rounded-xl md:rounded-2xl cursor-pointer  bg-gray2">
+            <h3 class="restoration-faq-trigger w-full  flex justify-between items-center text-left ">
+              <span class="text-lg sm:text-xl md:text-2xl font-normal leading-[100%] cursor-pointer">
+                How is this $999 when other agencies quote $5K-$15K?
+              </span>
+              <span class="restoration-faq-icon flex items-center justify-center cursor-pointer shrink-0">
+                <svg class="restoration-faq-plus w-4 h-4 sm:w-6 sm:h-6 md:w-7 md:h-7" xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 28 28" fill="none">
+                  <rect class="vertical-line" x="13" y="3" width="2" height="22" fill="#11171F" />
+                  <rect x="25" y="13" width="2" height="22" transform="rotate(90 25 13)" fill="#11171F" />
+                </svg>
+              </span>
+            </h3>
+
+            <div class="restoration-faq-content">
+              <div class="pb-4 text-dark2 text-[14px] md:text-base font-light font-farro mt-4">
+                Very little. We handle the technical setup, updates, and
+                maintenance, so you can focus on running your business. We’ll
+                also provide guidance whenever you need it.
+              </div>
+            </div>
+          </div>
+          <!-- ITEM -->
+          <div class="restoration-faq-item p-4 md:p-6 rounded-xl md:rounded-2xl cursor-pointer  bg-gray2">
+            <h3 class="restoration-faq-trigger w-full  flex justify-between items-center text-left ">
+              <span class="text-lg sm:text-xl md:text-2xl font-normal leading-[100%] cursor-pointer">
+                What about Google Ads / PPC?
+              </span>
+              <span class="restoration-faq-icon flex items-center justify-center cursor-pointer shrink-0">
+                <svg class="restoration-faq-plus w-4 h-4 sm:w-6 sm:h-6 md:w-7 md:h-7" xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 28 28" fill="none">
+                  <rect class="vertical-line" x="13" y="3" width="2" height="22" fill="#11171F" />
+                  <rect x="25" y="13" width="2" height="22" transform="rotate(90 25 13)" fill="#11171F" />
+                </svg>
+              </span>
+            </h3>
+
+            <div class="restoration-faq-content">
+              <div class="pb-4 text-dark2 text-[14px] md:text-base font-light font-farro mt-4">
+                Very little. We handle the technical setup, updates, and
+                maintenance, so you can focus on running your business. We’ll
+                also provide guidance whenever you need it.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- FAQ section -->
+
+  <!-- cta section start -->
+  <section class="cta-section relative section-padding bg-dark overflow-hidden font-bogle common-paragraph">
+    <img src="assets/images/shape-top.png"
+      class="img-fluid absolute top-0 left-0 xl:max-w-full lg:max-w-75 md:max-w-50 sm:max-w-37.5 sm:block hidden"
+      alt="" />
+    <img src="assets/images/shape-right.png"
+      class="img-fluid absolute bottom-0 right-0 xl:max-w-full lg:max-w-75 md:max-w-50 sm:max-w-37.5 sm:block hidden"
+      alt="" />
+
+    <div class="container">
+      <div class="cta-wrap z-80 relative">
+        <div class="max-w-184 mx-auto w-full">
+          <h2 class="text-center text-white text-[32px] sm:[50px] md:text-[64px] font-normal leading-[100%] mb-5">
+            Ready for a website that turns visitors into real calls?
+          </h2>
+          <p
+            class="text-[#97A1AE] text-[14px] sm:text-base font-normal leading-[130%] text-center max-w-184 font-farro mb-8">
+            Book a free 15-min call. We'll review your current site, identify
+            the three biggest things costing you new patients, and quote you
+            on the spot.
+          </p>
+
+          <!-- Button -->
+          <div class="w-full flex justify-center">
+            <a href="contact.html"
+              class="inline-flex items-center justify-center px-6 py-2 sm:px-8 sm:py-4 rounded-[100px] mega-reveal-btn relative overflow-hidden bg-orange text-white font-normal leading-[100px] transition-colors uppercase">
+              <div class="text-mask h-6 sm:h-7 overflow-hidden flex flex-col">
+                <span class="t-up text-base sm:text-xl font-medium text-white">
+                  Book a free 15-min call
+                </span>
+                <span class="t-down text-base sm:text-xl font-medium text-white">
+                  Book a free 15-min call
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- cta section end -->
+
+  <!-- footer section start -->
+  <footer class="relative">
+    <div class="bg-dark text-white border-t border-b border-dark2">
+      <div class="container">
+        <!-- Desktop Grid Layout -->
+        <div class="grid md:grid-cols-12 md:gap-8 lg:gap-12">
+          <div
+            class="lg:col-span-8 md:col-span-7 md:py-12 py-6 flex flex-col gap-25 justify-between md:border-b-0 border-b border-dark2">
+            <div class="grid md:grid-cols-4 grid-cols-2 xl:gap-8 gap-4">
+              <!-- Services Column -->
+              <div class="">
+                <h3 class="text-white text-base sm:text-lg font-semibold mb-3 lg:mb-6">
+                  Services
+                </h3>
+                <ul class="space-y-2 lg:space-y-3">
+                  <li>
+                    <a href="mobile-app-design.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">MOBILE
+                      APP DESIGN</a>
+                  </li>
+                  <li>
+                    <a href="dashboard-design.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">DASHBOARD
+                      DESIGN</a>
+                  </li>
+                  <li>
+                    <a href="website-design.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">WEBSITE
+                      DESIGN</a>
+                  </li>
+                  <li>
+                    <a href="web-application-design.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">WEB APP
+                      DESIGN</a>
+                  </li>
+                  <li>
+                    <a href="saas-design.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">SAAS
+                      DESIGN</a>
+                  </li>
+                  <li>
+                    <a href="branding-design.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">BRANDING</a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Pixxen Column -->
+              <div class="">
+                <h3 class="text-white text-base sm:text-lg font-semibold mb-3 lg:mb-6">
+                  Pixxen
+                </h3>
+                <ul class="space-y-2 lg:space-y-3">
+                  <li>
+                    <a href="about.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">ABOUT</a>
+                  </li>
+                  <li>
+                    <a href="contact.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">CONTACT</a>
+                  </li>
+                  <li>
+                    <a href="career.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">CAREER</a>
+                  </li>
+                  <li>
+                    <a href="team.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">TEAM</a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Resources Column -->
+              <div class="">
+                <h3 class="text-white text-base sm:text-lg font-semibold mb-3 lg:mb-6">
+                  Resources
+                </h3>
+                <ul class="space-y-2 lg:space-y-3">
+                  <li>
+                    <a href="case-study.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">CASE
+                      STUDIES</a>
+                  </li>
+                  <li>
+                    <a href="blog.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">BLOGS</a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Legal Column -->
+              <div class="">
+                <h3 class="text-white text-base sm:text-lg font-semibold mb-3 lg:mb-6">
+                  Legal
+                </h3>
+                <ul class="space-y-2 lg:space-y-3">
+                  <li>
+                    <a href="terms.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">TERMS</a>
+                  </li>
+                  <li>
+                    <a href="privacy.html"
+                      class="text-white hover:text-orange transition-colors text-[12px] sm:text-sm lg:text-base">PRIVACY</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- Copyright -->
+            <div class="mt-8 lg:mt-0 pt-6 lg:pt-0 border-t border-dark2 lg:border-0 md:block hidden">
+              <p class="text-white text-sm text-center lg:text-left">
+                © 2026 PIXXEN
+              </p>
+            </div>
+          </div>
+
+          <!-- Newsletter Column -->
+          <div
+            class="md:pl-10 lg:pl-14 md:border-l border-dark2 lg:col-span-4 md:col-span-5 md:py-12 sm:py-8 py-6 flex flex-col justify-between gap-5">
+            <div>
+              <h3 class="text-white md:text-lg text-base font-semibold md:mb-3 mb-2 lg:mb-4">
+                Join 5,000+ design lovers.
+              </h3>
+              <p class="text-white sm:text-sm text-[12px] mb-4 lg:mb-6">
+                Monthly design insights, case studies, and inspiration
+                straight to your inbox.
+              </p>
+
+              <!-- Email Input -->
+              <div class="relative mb-3 md:mb-8 lg:mb-12">
+                <input type="email" placeholder="Email address"
+                  class="w-full bg-transparent border border-dark2 rounded-2xl px-4 py-5 lg:py-3.5 h-16 text-white placeholder:text-white focus:outline-none focus:border-soft-orange transition-colors text-sm lg:text-base pr-14" />
+                <button
+                  class="absolute group cursor-pointer right-px top-1/2 -translate-y-1/2 bg-dark2 hover:bg-orange p-3.75 rounded-r-2xl transition-colors">
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M21.5628 14.6665L14.4108 7.51452L16.2964 5.62891L26.6673 15.9999L16.2964 26.3707L14.4108 24.4851L21.5628 17.3332H5.33398V14.6665H21.5628Z"
+                      fill="#fff" class="group-hover:fill-white transition-colors" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="flex md:justify-start justify-center md:gap-2 gap-1 lg:gap-2">
+              <a href="#"
+                class="bg-dark2 hover:bg-orange p-3 sm:rounded-2xl rounded-xl sm:h-16 h-13 sm:w-16 w-13 flex items-center justify-center transition-colors">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M19.9887 11.5716C19.9029 9.94513 19.3313 8.44745 18.4163 7.22097C18.1749 7.48407 17.8785 7.7698 17.4957 8.09159C16.5881 8.85458 15.4887 9.54307 14.1834 10.101C14.3498 10.4506 14.5029 10.7899 14.6376 11.1098L14.6388 11.1125C14.6652 11.1742 14.6879 11.2306 14.7321 11.3418C14.7379 11.3562 14.7433 11.3697 14.7485 11.3825C16.2621 11.2122 17.8576 11.2749 19.4049 11.4845C19.6106 11.5123 19.805 11.5415 19.9887 11.5716ZM10.6044 4.1213C10.7783 4.36621 10.9602 4.62859 11.1803 4.95378C11.7929 5.8589 12.396 6.81391 12.9604 7.79507C13.0749 7.99416 13.187 8.19289 13.2964 8.39112C14.5193 7.90993 15.5296 7.30281 16.3438 6.62486C16.6731 6.35063 16.9383 6.093 17.1403 5.86972C15.7501 4.70277 13.9571 4 12 4C11.524 4 11.0576 4.04158 10.6044 4.1213ZM4.25266 9.99755C4.83145 9.98452 5.48467 9.94941 6.29303 9.87518C7.90024 9.72758 9.54141 9.46249 11.1549 9.05274C10.5719 8.03721 9.93888 7.02331 9.29452 6.05378C8.98479 5.58775 8.68357 5.14992 8.45484 4.82642C6.39541 5.84613 4.83794 7.72658 4.25266 9.99755ZM5.78366 17.036C6.17111 16.4693 6.68061 15.8314 7.35797 15.1374C8.81199 13.6478 10.5286 12.4878 12.5139 11.8473C12.5417 11.8391 12.5604 11.8336 12.576 11.829C12.411 11.4651 12.2562 11.1405 12.1003 10.8342C10.2643 11.3687 8.3303 11.703 6.40279 11.8762C5.46319 11.9606 4.62005 11.9981 4 12.0044C4.00102 13.9112 4.66915 15.662 5.78366 17.036ZM15.0045 19.4166C14.9001 18.8745 14.7669 18.2706 14.5899 17.574C14.2689 16.3112 13.8668 15.012 13.373 13.7078C11.3712 14.4343 9.77574 15.4974 8.54309 16.7649C7.94904 17.3757 7.51244 17.9537 7.22642 18.4203C8.55892 19.4127 10.2109 20 12 20C13.0626 20 14.0769 19.7928 15.0045 19.4166ZM16.8778 18.3414C18.4073 17.1632 19.4985 15.444 19.8652 13.4703C19.5253 13.3865 19.094 13.3005 18.6196 13.2346C17.5756 13.0897 16.5014 13.0655 15.4409 13.2018C15.8933 14.4764 16.2642 15.7332 16.5608 16.9361C16.6903 17.4614 16.7958 17.9358 16.8778 18.3414ZM12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22Z"
+                    fill="white" />
+                </svg>
+              </a>
+              <a href="#"
+                class="bg-dark2 hover:bg-orange p-3 sm:rounded-2xl rounded-xl sm:h-16 h-13 sm:w-16 w-13 flex items-center justify-center transition-colors">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M7.5 11C8.60457 11 9.5 10.1046 9.5 9C9.5 7.89543 8.60457 7 7.5 7H3V11H7.5ZM8.5 13H3V17H8.5C9.60457 17 10.5 16.1046 10.5 15C10.5 13.8954 9.60457 13 8.5 13ZM10.5632 11.5725C11.7239 12.2726 12.5 13.5457 12.5 15C12.5 17.2091 10.7091 19 8.5 19H1V5H7.5C9.70914 5 11.5 6.79086 11.5 9C11.5 9.97964 11.1478 10.877 10.5632 11.5725ZM15.5 6H21V7.5H15.5V6ZM23 14.5H15.5V14.75C15.5 16.2688 16.7312 17.5 18.25 17.5C19.3187 17.5 20.245 16.8904 20.7001 16H22.8338C22.2851 18.0169 20.4407 19.5 18.25 19.5C15.6266 19.5 13.5 17.3734 13.5 14.75V13.25C13.5 10.6266 15.6266 8.5 18.25 8.5C20.8734 8.5 23 10.6266 23 13.25V14.5ZM20.8965 12.5C20.57 11.3457 19.5088 10.5 18.25 10.5C16.9912 10.5 15.93 11.3457 15.6035 12.5H20.8965Z"
+                    fill="white" />
+                </svg>
+              </a>
+              <a href="#"
+                class="bg-dark2 hover:bg-orange p-3 sm:rounded-2xl rounded-xl sm:h-16 h-13 sm:w-16 w-13 flex items-center justify-center transition-colors">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M13 9H17.5L17 11H13V20H11V11H7V9H11V7.12777C11 5.34473 11.1857 4.69816 11.5343 4.04631C11.8829 3.39446 12.3945 2.88288 13.0463 2.53427C13.6982 2.18565 14.3447 2 16.1278 2C16.6498 2 17.1072 2.05 17.5 2.15V4H16.1278C14.8041 4 14.401 4.07784 13.9895 4.29789C13.6862 4.46011 13.4601 4.68619 13.2979 4.98951C13.0778 5.40096 13 5.80407 13 7.12777V9Z"
+                    fill="white" />
+                </svg>
+              </a>
+              <a href="#"
+                class="bg-dark2 hover:bg-orange p-3 sm:rounded-2xl rounded-xl sm:h-16 h-13 sm:w-16 w-13 flex items-center justify-center transition-colors">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M12 9.55005C12.9171 8.61327 14.1111 8 15.5 8C18.5375 8 21 10.4624 21 13.5V21H19V13.5C19 11.567 17.433 10 15.5 10C13.567 10 12 11.567 12 13.5V21H10V8.5H12V9.55005ZM5 6.5C4.17157 6.5 3.5 5.82843 3.5 5C3.5 4.17157 4.17157 3.5 5 3.5C5.82842 3.5 6.5 4.17157 6.5 5C6.5 5.82843 5.82842 6.5 5 6.5ZM4 8.5H6V21H4V8.5Z"
+                    fill="white" />
+                </svg>
+              </a>
+            </div>
+            <!-- Copyright -->
+            <div class="mt-1 flex justify-center md:hidden">
+              <p class="text-white text-sm text-center lg:text-left">
+                © 2026 PIXXEN
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bg-linear-to-b from-dark to-orange sticky -z-10 bottom-0 left-0 w-full flex justify-center items-end">
+      <div class="flex justify-center text-center">
+        <img src="assets/images/pixxen-footerlogo.png" class="img-fluid w-full object-contain" alt="footerlogo" />
+      </div>
+    </div>
+  </footer>
+  <!-- footer section end -->
+
+  <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.20.3/TweenLite.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.5.3/dist/js/splide-extension-auto-scroll.min.js">
+  </script>
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
